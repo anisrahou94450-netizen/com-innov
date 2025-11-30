@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>COM INNOV - Recrutement en Communication</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #ffffff;
+            color: #000000;
+        }
+
+        header {
+            background-color: #0a3d62;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        nav {
+            display: flex;
+            justify-content: center;
+            background-color: #000000;
+            padding: 10px 0;
+        }
+
+        nav a {
+            color: white;
+            margin: 0 20px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .section {
+            padding: 40px;
+            text-align: center;
+        }
+
+        .blue-box {
+            background-color: #0a3d62;
+            color: white;
+            padding: 30px;
+            border-radius: 10px;
+            width: 80%;
+            margin: auto;
+        }
+
+        footer {
+            background-color: #000000;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>COM INNOV</h1>
+        <p>Organisation spécialisée dans le recrutement en communication</p>
+    </header>
+
+    <nav>
+        <a href="#presentation">Présentation</a>
+        <a href="#services">Nos services</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <section id="presentation" class="section">
+        <h2>Qui sommes-nous ?</h2>
+        <p>COM INNOV est une entreprise de recrutement dédiée aux métiers de la communication. 
+        Nous accompagnons les entreprises dans la recherche de profils créatifs, innovants et spécialisés.</p>
+    </section>
+
+    <section id="services" class="section">
+        <div class="blue-box">
+            <h2>Nos services</h2>
+            <p>✔ Recrutement de professionnels en communication</p>
+            <p>✔ Conseils en ressources humaines</p>
+            <p>✔ Accompagnement des candidats</p>
+            <p>✔ Mise en relation entreprises / talents</p>
+        </div>
+    </section>
+
+    <section id="contact" class="section">
+        <h2>Contact</h2>
+        <p>Email : contact@cominnov.fr</p>
+        <p>Téléphone : 06 00 00 00 00</p>
+        <p>Adresse : 10 Rue de la Communication, Paris</p>
+    </section>
+
+    <footer>
+        <p>© 2025 COM INNOV - Tous droits réservés</p>
+    </footer>
+
+</body>
+</html>
